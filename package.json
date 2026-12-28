@@ -1,0 +1,8 @@
+{
+  "name": "orders-api",
+  "version": "1.0.0",
+  "description": "API de gestion des commandes (exemple du cours IDP)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "MIT"
+}
